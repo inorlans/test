@@ -1,0 +1,9 @@
+[
+  {"insert":"沿湖散步\n"},
+  {"insert":{"mediaGroup":{"mediaIds":["PHOTO_ID","VIDEO_ID"],"layoutTemplate":"c2_row"}}},
+  {"insert":"\n沿途的声音\n"},
+  {"insert":{"mediaGroup":{"mediaIds":["AUDIO_ID"]}}},
+  {"insert":"\n路线图\n"},
+  {"insert":{"mediaGroup":{"mediaIds":["FILE_ID"]}}},
+  {"insert":"\n"}
+]

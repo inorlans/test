@@ -1,0 +1,10 @@
+[
+  {"insert":"工作日报"},
+  {"insert":"\n","attributes":{"header":1}},
+  {"insert":"今日进展","attributes":{"bold":true,"color":"#157465"}},
+  {"insert":"\n"},
+  {"insert":"完成访问日志的中英文测试"},
+  {"insert":"\n","attributes":{"list":"bullet"}},
+  {"insert":"明天继续核对图片排版。"},
+  {"insert":"\n","attributes":{"blockquote":true}}
+]

@@ -1,0 +1,8 @@
+[
+  {"insert":"湖边的清晨"},
+  {"insert":"\n","attributes":{"header":1}},
+  {"insert":"原计划睡个懒觉","attributes":{"strike":true}},
+  {"insert":"，结果赶上了"},
+  {"insert":"第一缕晨光","attributes":{"underline":true,"bold":true}},
+  {"insert":"。\n"}
+]

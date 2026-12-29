@@ -1,0 +1,8 @@
+[
+  {"insert":"周末清单"},
+  {"insert":"\n","attributes":{"header":2}},
+  {"insert":"整理照片"},
+  {"insert":"\n","attributes":{"list":"checked"}},
+  {"insert":"给家人寄明信片"},
+  {"insert":"\n","attributes":{"list":"unchecked"}}
+]

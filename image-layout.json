@@ -1,0 +1,7 @@
+[
+  {"insert":"一早一晚\n"},
+  {"insert":{"mediaGroup":{"imageIds":["FIRST_PHOTO_ID","SECOND_PHOTO_ID"],"layoutTemplate":"c2_row"}}},
+  {"insert":"\n"},
+  {"insert":{"divider":"---"}},
+  {"insert":"\n同一个湖边，两种颜色。\n"}
+]
